@@ -6,3 +6,8 @@
 	editor = nvim
 [init]
 	defaultBranch = master
+[merge]
+	tool = nvimdiff
+[mergetool]
+	prompt = false
+	keepBackup = false
